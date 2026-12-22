@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "linkora/links",
+	"version": "1.0.0",
+	"title": "Linkora Links",
+	"category": "widgets",
+	"description": "Show your Linkora contact, social and platform links anywhere in your content.",
+	"keywords": [ "contact", "social", "whatsapp", "links", "icons" ],
+	"textdomain": "linkora-smart-contact-social-links",
+	"attributes": {
+		"widgetId": { "type": "number", "default": 0 },
+		"layout": { "type": "string", "default": "" },
+		"display": { "type": "string", "default": "" },
+		"size": { "type": "string", "default": "" },
+		"iconStyle": { "type": "string", "default": "" },
+		"alignment": { "type": "string", "default": "" },
+		"title": { "type": "string", "default": "" },
+		"category": { "type": "string", "default": "" }
+	},
+	"supports": {
+		"html": false,
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "linkora-block-editor",
+	"style": "linkora"
+}
